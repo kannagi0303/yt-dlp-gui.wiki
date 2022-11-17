@@ -6,3 +6,5 @@
 - [External Downloader](External-Downloader)
 ***
 - [Operation Instructions](Operation-Instructions)
+***
+- [Changelog](Changelog)
