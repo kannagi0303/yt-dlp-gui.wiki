@@ -7,6 +7,8 @@
 ***
 - [Operation Instructions](Operation-Instructions)
 ***
+- [Changelog](Changelog)
+
 ## Thanks
 - [ShiSheng233](https://github.com/kannagi0303/yt-dlp-gui/issues?q=is%3Apr+author%3AShiSheng233)
   - Add a CI builder
