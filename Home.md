@@ -1,3 +1,5 @@
+# yt-dlp-gui
+***
 - [Getting Started](Getting-Started)
 - [Localized Language](Localized-Language)
 - [Use Configuration](Use-Configuration)
