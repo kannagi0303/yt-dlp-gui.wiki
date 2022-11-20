@@ -18,5 +18,5 @@
 - **Local Language Provider**
   - English (kannagi0303)
   - Traditional Chinese (kannagi0303)
-  - Simplified Chinese ([ShiSheng233/master](https://github.com/kannagi0303/yt-dlp-gui/commit/1c8c7a3ab719abfed4d6fa2bd48f5e2d8aaa15a1))
+  - Simplified Chinese ([ShiSheng233](https://github.com/ShiSheng233))
   - Polish ([nicrame](https://github.com/kannagi0303/yt-dlp-gui/issues?q=is%3Apr+author%3Anicrame))
