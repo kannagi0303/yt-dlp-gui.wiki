@@ -1,7 +1,9 @@
 # Use
 
 1. Select your local language from the [languages](https://github.com/kannagi0303/yt-dlp-gui/tree/master/languages) folder
-2. Download&Put `yt-dlp.lang` in the same folder as `yt-dlp.exe`
+2. Download&Put `yt-dlp-gui.lang` in the same folder as `yt-dlp-gui.exe`
+
+![](https://user-images.githubusercontent.com/78738403/204699216-c8e1da7b-17d6-44a9-ba57-6be7fe5591ce.png)
 
 # Make
 * You can use the [English version](https://github.com/kannagi0303/yt-dlp-gui/blob/master/languages/en-US/yt-dlp-gui.lang) as a template to modify
