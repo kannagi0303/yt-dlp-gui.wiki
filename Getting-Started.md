@@ -3,6 +3,9 @@ Since this software only provides GUI interface, you must obtain the application
 * [yt-dlp](https://github.com/yt-dlp/yt-dlp) or other compatible applications.
 * [FFMPEG](https://ffmpeg.org/download.html#build-windows)
 
+# Use Third Party Installer
+* [youtube-dlp-gui-installer](https://github.com/kazukikasama/youtube-dlp-gui-installer) ([kazukikasama](https://github.com/kazukikasama)) - An Automatic installer for dlp-gui project
+
 # Use yt-dlp-gui
 1. Download [yt-dlp-gui.exe](https://github.com/kannagi0303/yt-dlp-gui/releases)
 2. Place `yt-dlp.exe` and `ffmpeg.exe` in the same folder as `yt-dlp-gui.exe`
