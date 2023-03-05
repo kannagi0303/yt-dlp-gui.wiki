@@ -23,3 +23,4 @@
   - Russian ([lzrdblzzrd](https://github.com/kannagi0303/yt-dlp-gui/commits?author=lzrdblzzrd))
   - Japanese ([maboroshin](https://github.com/kannagi0303/yt-dlp-gui/commits?author=maboroshin))
   - German ([holzfuss](https://github.com/holzfuss))
+  - French ([fds39](https://github.com/fds39))
