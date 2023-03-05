@@ -20,3 +20,6 @@
   - Traditional Chinese (kannagi0303)
   - Simplified Chinese ([ShiSheng233](https://github.com/ShiSheng233))
   - Polish ([nicrame](https://github.com/kannagi0303/yt-dlp-gui/issues?q=is%3Apr+author%3Anicrame))
+  - Russian ([lzrdblzzrd](https://github.com/kannagi0303/yt-dlp-gui/commits?author=lzrdblzzrd))
+  - Japanese ([maboroshin](https://github.com/kannagi0303/yt-dlp-gui/commits?author=maboroshin))
+  - German ([holzfuss](https://github.com/holzfuss))
