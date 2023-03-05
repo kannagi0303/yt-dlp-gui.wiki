@@ -1,3 +1,19 @@
+2023.03.05
+- [Add] Added the Speed Limit feature.
+- [Add] Customizable location of yt-dlp, ffmpeg, etc. (Requires manual modification of yaml).
+- [Add] Added an option for automatic download after analysis.
+- [Add] Can be saved as an mkv file (click Browse to manually modify after analysis).
+- [Fixed] Corrected the issue of proxy settings being applied to aria2.
+- [Fixed] Improved the issue of not being able to start when there are no folder permissions.
+- [Fixed] Improved the issue of clipboard errors occurring at times.
+- [Change] Changed the layout position of the UI.
+
+2022.11.29
+- [New] Support Proxy Option
+- [New] Support Chapters Download
+- [New] About window allows localization authors to add more information (unlimited)
+- [Change] Show Dynamic Range in video selection list (ex: HDR10)
+
 2022.11.14
 - [New] Support localization
 
