@@ -24,3 +24,4 @@
   - Japanese ([maboroshin](https://github.com/kannagi0303/yt-dlp-gui/commits?author=maboroshin))
   - German ([holzfuss](https://github.com/holzfuss))
   - French ([fds39](https://github.com/fds39))
+  - Spanish ([marcosSea](https://github.com/marcosSea))
